@@ -87,7 +87,7 @@ def main():
     ap.add_argument("--lookback", default="27")
     ap.add_argument("--asset", "--assets", dest="asset", default="NQ",
                     help="NQ, ES or RTY — the only symbol the pipeline runs and checks files for")
-    ap.add_argument("--pipeline", default="unified_traveler_pipeline_6_2_10.py")
+    ap.add_argument("--pipeline", default="unified_traveler_pipeline_6_2_11.py")
     ap.add_argument("--dir", "-d", default=app_folder("CSVs"), help="CSVs folder (feeds, measurement, matrices)")
     ap.add_argument("--output-dir", "-o", default=app_folder("reports"),
                     help="Where the pipeline writes and Recommendations reads")
