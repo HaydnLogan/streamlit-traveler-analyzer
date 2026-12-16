@@ -103,7 +103,7 @@ def main():
         extra = extra[1:]
 
     ts = datetime.strptime(a.dt.strip(), "%Y-%m-%d %H:%M").strftime("%Y%m%d_%H%M")
-    print(f"run_session 6.2.10 · {a.asset} only · pipeline {a.pipeline} · CSVs {os.path.abspath(a.dir)}")
+    print(f"run_session 6.2.11 · {a.asset} only · pipeline {a.pipeline} · CSVs {os.path.abspath(a.dir)}")
     py = sys.executable
 
     # ---- step 1: pipeline (Matched → Reporter → Signal Matrix with the Recommendations tab)
